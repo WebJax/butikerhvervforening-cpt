@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@wordpress/scripts": "^27.6.0",
+    "leaflet": "^1.9.4"
+  },
+  "scripts": {
+    "build": "wp-scripts build src/index.js src/view.js --output-path=build"
+  }
+}
