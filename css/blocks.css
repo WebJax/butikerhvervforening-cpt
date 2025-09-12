@@ -64,9 +64,12 @@
 
 .bef-profile-card__title-container {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 10px;
     margin-bottom: 10px;
+    flex-direction: column;
+    position: relative;
+    top: -80px;
 }
 
 .bef-profile-card__logo {
@@ -74,15 +77,16 @@
 }
 
 .bef-profile-card__logo img {
-    width: 40px;
-    height: 40px;
+    width: 80px;
+    height: 80px;
     border-radius: 6px;
     object-fit: cover;
+    box-shadow: 4px 4px 20px -10px;
 }
 
 .bef-profile-card__title {
     margin: 0;
-    font-size: 1.2em;
+    font-size: 2em;
     font-weight: 600;
     color: #1a1a1a;
     line-height: 1.3;

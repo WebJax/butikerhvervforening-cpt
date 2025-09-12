@@ -114,8 +114,8 @@ const ProfileCardEdit = ({ attributes, setAttributes }) => {
                     <div className="bef-profile-card__contact">
                         {selectedPost.address && (
                             <div className="bef-profile-card__address">
-                                <strong>{__('Adresse:', 'butikerhvervforening-cpt')}</strong><br />
-                                {selectedPost.address}<br />
+                                <strong>{__('Adresse: ', 'butikerhvervforening-cpt')}</strong>
+                                {selectedPost.address} ', '
                                 {selectedPost.postal} {selectedPost.city}
                             </div>
                         )}
